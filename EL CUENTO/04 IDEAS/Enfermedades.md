@@ -1,0 +1,1 @@
+- el cuerpo se debilita y los dientes empiezan a crecer sin control hasta que dislocan la mandíbula 
