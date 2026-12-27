@@ -31,3 +31,5 @@ ___
 Caballo con plumas hacia atrás en la cabeza
 ___
 Animales que solo comen comida descompuesta, reúnen todo lo que cazan en montones y lo dejan pudrirse 
+___
+Animal que lanza la lengua como camaleón pero es afilada, para cazar hace que sus presas se desangren 
