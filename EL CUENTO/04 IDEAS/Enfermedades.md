@@ -1,1 +1,2 @@
 - el cuerpo se debilita y los dientes empiezan a crecer sin control hasta que dislocan la mandíbula 
+- el veneno de una planta con las raices por encima del suelo hace que una persona se hinche y explote
