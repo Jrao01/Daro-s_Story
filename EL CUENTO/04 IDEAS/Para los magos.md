@@ -21,3 +21,4 @@ Los magos de luna pueden ver mu lejos
 ___
 Cuando se acerca se para el viento 
 ___
+Hay magos de plantas que se especializan en venenos
